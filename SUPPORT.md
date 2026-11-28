@@ -2,7 +2,7 @@
 
 ## Before opening an issue / Перед створенням Issue
 
-1. Check that you are using the current public version linked on [KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
+1. Check that you are using the current public version available from [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) or [KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
 2. Test in a **new backup save** or a controlled test setup if possible; do not risk your only save.
 3. Note the game version, mod version, multiplayer/single-player mode, and any other economy mods.
 4. Reproduce the issue with clear steps. If safe, test with only this mod enabled to narrow down a conflict.
@@ -18,6 +18,6 @@
 
 Use **[🐛 Bug report](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** or **[💡 Feature request](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**. You don't need to know programming. The repository collects feedback and ideas only; source code is not available and pull requests are not requested.
 
-**Official ready-to-play download:** [KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora). GitHub is not an alternate download location.
+**Authorized ready-to-play downloads:** [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) and [KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora). Download the playable mod ZIP from Releases, not the repository's Code → Download ZIP option.
 
 Do not publish confidential information or private save files without reviewing them first.

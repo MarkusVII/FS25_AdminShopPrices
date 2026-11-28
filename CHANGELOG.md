@@ -1,6 +1,6 @@
 # Changelog
 
-This changelog documents the **public KingMods release** confirmed when this repository starter was prepared. Add future entries only after verifying a release.
+This changelog documents verified public releases of Admin Shop Prices on KingMods and GitHub.
 
 ## v1.1.0.0
 
@@ -11,4 +11,4 @@ This changelog documents the **public KingMods release** confirmed when this rep
 - Added optional integration with Economy Control.
 - Improved supported operations involving resources, productions, and services.
 
-**Official release listing:** https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora
+**Release listings:** [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) · [KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)

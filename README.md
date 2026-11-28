@@ -9,11 +9,11 @@
 **In-game price management — Mod for Farming Simulator 25**
 
 ![Farming Simulator 25](https://img.shields.io/badge/Game-Farming%20Simulator%2025-5b7f37?style=flat-square)
-![Version](https://img.shields.io/badge/KingMods-v1.1.0.0-blue?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.1.0.0-blue?style=flat-square)
 ![Access](https://img.shields.io/badge/Access-Free-brightgreen?style=flat-square)
-![Status](https://img.shields.io/badge/Download-KingMods-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Download-GitHub%20%7C%20KingMods-orange?style=flat-square)
 
-**[⬇️ Download on KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)** · **[🇺🇦 Українською](README.uk.md)** · **[🐛 Report a bug](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Suggest an idea](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
+**[⬇️ Download on GitHub](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** · **[Download on KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)** · **[🇺🇦 Українською](README.uk.md)** · **[🐛 Report a bug](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Suggest an idea](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
 
 </div>
 
@@ -71,16 +71,16 @@ The editor also covers **work and service costs** and **production buildings**, 
 |:---:|:---:|
 | ![Services, workers and delivery prices](assets/screenshots/05-services-and-workers.webp) | ![Production building pricing, including an on-map Bakery](assets/screenshots/06-on-map-production-editor.webp) |
 
-For downloads and release details, visit **[KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)**.
+For downloads and release details, visit **[GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** or **[KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)**.
 
 ## 📥 Download & installation
 
-1. Download the latest public **Admin Shop Prices** archive from **[KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)**.
+1. Download the latest public **Admin Shop Prices** archive from **[GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** or **[KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)**.
 2. Place the mod `.zip` in your active **Farming Simulator 25** mods folder. Keep it zipped unless the mod's distribution instructions say otherwise.
 3. Enable the mod in your save game and launch the game.
 4. Locate its controls in the game's controls/settings menu if needed.
 
-> **Official downloads: KingMods only.** This repository is for information, screenshots, bug reports and feature suggestions. **No source code, mod ZIPs or GitHub Releases are distributed here.** The GitHub **Code → Download ZIP** option downloads this page's documentation, **not the playable mod**. An official GIANTS ModHub download is not claimed here.
+> **Authorized downloads: GitHub Releases and KingMods.** Download the playable `FS25_AdminShopPrices.zip` from [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) or KingMods. The GitHub **Code → Download ZIP** option downloads repository files, **not the playable mod**. The repository does not publish source files separately; the existing proprietary license remains in effect. An official GIANTS ModHub download is not claimed here.
 
 ## 🤝 Compatibility & multiplayer
 

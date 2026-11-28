@@ -2,7 +2,7 @@
 
 **Твої правила. Твої ціни. Твоя економіка у Farming Simulator 25.**
 
-**[⬇️ Завантажити на KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)** · **[English README](README.md)** · **[🐛 Повідомити про помилку](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Запропонувати ідею](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
+**[⬇️ Завантажити на GitHub](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** · **[Завантажити на KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)** · **[English README](README.md)** · **[🐛 Повідомити про помилку](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Запропонувати ідею](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
 
 ## Що це за мод?
 
@@ -63,9 +63,9 @@
 
 ## Завантаження
 
-Актуальна публічна версія на момент підготовки сторінки — **v1.1.0.0**. Завантажуй мод зі [сторінки KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
+Актуальна публічна версія на момент підготовки сторінки — **v1.1.0.0**. Завантажуй мод із [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) або зі [сторінки KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
 
-**KingMods — єдине офіційне місце завантаження готового мода.** GitHub призначений для опису, скриншотів, повідомлень про помилки та ідей. Тут **немає вихідного коду, ZIP-файлів мода чи релізів GitHub**. Кнопка GitHub **Code → Download ZIP** завантажує лише файли цієї інформаційної сторінки, а не мод.
+**Офіційні канали завантаження: GitHub Releases та KingMods.** Готовий архів `FS25_AdminShopPrices.zip` доступний у [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest). Кнопка GitHub **Code → Download ZIP** завантажує файли репозиторію, а не готовий мод. Вихідні файли окремо не публікуються; чинна пропрієтарна ліцензія залишається без змін.
 
 ## Маєш ідею чи знайшов помилку?
 
