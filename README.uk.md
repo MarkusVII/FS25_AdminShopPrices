@@ -2,7 +2,7 @@
 
 **Твої правила. Твої ціни. Твоя економіка у Farming Simulator 25.**
 
-**[⬇️ Завантажити на GitHub](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** · **[Завантажити на KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)** · **[English README](README.md)** · **[🐛 Повідомити про помилку](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Запропонувати ідею](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
+**[⬇️ ModHub](https://www.farming-simulator.com/mod.php?mod_id=377581&title=fs2025)** · **[Завантажити на GitHub](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** · **[Завантажити на KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora)** · **[English README](README.md)** · **[🐛 Повідомити про помилку](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Запропонувати ідею](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
 
 ## Що це за мод?
 
@@ -63,9 +63,9 @@
 
 ## Завантаження
 
-Актуальна публічна версія на момент підготовки сторінки — **v1.1.0.0**. Завантажуй мод із [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) або зі [сторінки KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
+Актуальна публічна версія на момент підготовки сторінки — **v1.1.0.0**. Завантажуй мод із [ModHub](https://www.farming-simulator.com/mod.php?mod_id=377581&title=fs2025), [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) або зі [сторінки KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora).
 
-**Офіційні канали завантаження: GitHub Releases та KingMods.** Готовий архів `FS25_AdminShopPrices.zip` доступний у [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest). Кнопка GitHub **Code → Download ZIP** завантажує файли репозиторію, а не готовий мод. Вихідні файли окремо не публікуються; чинна пропрієтарна ліцензія залишається без змін.
+**Офіційні канали завантаження: ModHub, GitHub Releases та KingMods.** Готовий архів `FS25_AdminShopPrices.zip` доступний у [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest). Кнопка GitHub **Code → Download ZIP** завантажує файли репозиторію, а не готовий мод. Вихідні файли окремо не публікуються; чинна пропрієтарна ліцензія залишається без змін.
 
 ## Маєш ідею чи знайшов помилку?
 
@@ -81,4 +81,4 @@ GitHub не приймає внесків у вихідний код мода. �
 
 Також можна підтримати проєкт відгуком, повідомленням про помилку або рекомендацією іншим гравцям.
 
-**Автор: MarkusVII** ([сторінка мода на KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)). Проєкт не є офіційним продуктом GIANTS Software.
+**Автор: MarkusVII** ([сторінка мода на KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora)). Проєкт не є офіційним продуктом GIANTS Software.

@@ -11,9 +11,9 @@
 ![Farming Simulator 25](https://img.shields.io/badge/Game-Farming%20Simulator%2025-5b7f37?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-v1.1.0.0-blue?style=flat-square)
 ![Access](https://img.shields.io/badge/Access-Free-brightgreen?style=flat-square)
-![Status](https://img.shields.io/badge/Download-GitHub%20%7C%20KingMods-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Download-ModHub%20%7C%20KingMods%20%7C%20GitHub-orange?style=flat-square)
 
-**[⬇️ Download on GitHub](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** · **[Download on KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)** · **[🇺🇦 Українською](README.uk.md)** · **[🐛 Report a bug](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Suggest an idea](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
+**[⬇️ ModHub](https://www.farming-simulator.com/mod.php?mod_id=377581&title=fs2025)** · **[Download on GitHub](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** · **[Download on KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora)** · **[🇺🇦 Українською](README.uk.md)** · **[🐛 Report a bug](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=bug_report.yml)** · **[💡 Suggest an idea](https://github.com/MarkusVII/FS25_AdminShopPrices/issues/new?template=feature_request.yml)**
 
 </div>
 
@@ -71,16 +71,16 @@ The editor also covers **work and service costs** and **production buildings**, 
 |:---:|:---:|
 | ![Services, workers and delivery prices](assets/screenshots/05-services-and-workers.webp) | ![Production building pricing, including an on-map Bakery](assets/screenshots/06-on-map-production-editor.webp) |
 
-For downloads and release details, visit **[GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** or **[KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)**.
+For downloads and release details, visit **[ModHub](https://www.farming-simulator.com/mod.php?mod_id=377581&title=fs2025)**, **[GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** or **[KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora)**.
 
 ## 📥 Download & installation
 
-1. Download the latest public **Admin Shop Prices** archive from **[GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** or **[KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora)**.
+1. Download the latest public **Admin Shop Prices** archive from **[ModHub](https://www.farming-simulator.com/mod.php?mod_id=377581&title=fs2025)**, **[GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest)** or **[KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora)**.
 2. Place the mod `.zip` in your active **Farming Simulator 25** mods folder. Keep it zipped unless the mod's distribution instructions say otherwise.
 3. Enable the mod in your save game and launch the game.
 4. Locate its controls in the game's controls/settings menu if needed.
 
-> **Authorized downloads: GitHub Releases and KingMods.** Download the playable `FS25_AdminShopPrices.zip` from [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) or KingMods. The GitHub **Code → Download ZIP** option downloads repository files, **not the playable mod**. The repository does not publish source files separately; the existing proprietary license remains in effect. An official GIANTS ModHub download is not claimed here.
+> **Authorized downloads: ModHub, GitHub Releases and KingMods.** Download the playable `FS25_AdminShopPrices.zip` from [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest) or KingMods. The GitHub **Code → Download ZIP** option downloads repository files, **not the playable mod**. The repository does not publish source files separately; the existing proprietary license remains in effect.
 
 ## 🤝 Compatibility & multiplayer
 
@@ -106,7 +106,7 @@ See **[Support & troubleshooting](SUPPORT.md)** for guidance. This repository do
 
 **v1.1.0.0** — Expanded editor to six economic categories; added separate buy/sell operations, price modes, presets, improved search and filters, and optional Economy Control integration.
 
-Read the [changelog](CHANGELOG.md) or the [KingMods listing](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
+Read the [changelog](CHANGELOG.md) or the [KingMods listing](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora).
 
 ## ❤️ Support development
 
@@ -120,7 +120,7 @@ You can also help by sharing the mod, reporting bugs, and leaving constructive f
 
 ## 👤 Credits
 
-**Created by MarkusVII** — [KingMods mod page](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora).
+**Created by MarkusVII** — [KingMods mod page](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora).
 
 Farming Simulator and its trademarks belong to their respective owners. This is an independent community mod project.
 

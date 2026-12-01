@@ -36,7 +36,7 @@ This notice applies only to material for which MarkusVII holds the relevant righ
 
 ## Distribution status
 
-The mod is available free of charge through authorized distribution channels, including [KingMods](https://www.kingmods.net/ru/fs25/mods/84435/tseny-magazina-administratora) and [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest). Additional authorized download links may be announced by the maintainer. This repository provides documentation and feedback, and its Releases section distributes the playable mod archive. Source files are not published separately. Distribution of the archive does not change the permissions or restrictions in this license.
+The mod is available free of charge through authorized distribution channels, including [ModHub](https://www.farming-simulator.com/mod.php?mod_id=377581&title=fs2025), [KingMods](https://www.kingmods.net/ru/fs25/mods/83291/tseny-v-magazine-administratora) and [GitHub Releases](https://github.com/MarkusVII/FS25_AdminShopPrices/releases/latest). Additional authorized download links may be announced by the maintainer. This repository provides documentation and feedback, and its Releases section distributes the playable mod archive. Source files are not published separately. Distribution of the archive does not change the permissions or restrictions in this license.
 
 This is a proprietary usage license and copyright notice, not an OSI-approved open-source license.
 
